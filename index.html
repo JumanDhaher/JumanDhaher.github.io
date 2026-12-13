@@ -65,6 +65,10 @@
   .job li b { font-weight: 600; color: var(--ink); }
   .item li::marker { color: var(--ink-3); }
 
+  .shots { display: flex; gap: 12px; margin: 14px 0 12px; overflow-x: auto; padding-bottom: 4px; }
+  .shots img { flex: 0 0 auto; width: 150px; height: auto; aspect-ratio: 415 / 900; object-fit: cover; object-position: top; border-radius: 14px; border: 1px solid var(--line); background: #fff; }
+  @media (max-width: 600px) { .shots img { width: 128px; } }
+
   .also { margin: 18px 0 0; padding: 0; list-style: none; }
   .also li { padding: 6px 0; color: var(--ink-2); }
   .also b { font-weight: 600; color: var(--ink); }
@@ -116,9 +120,10 @@
   </div>
 
   <div class="item">
-    <div class="item-head"><h3>Thabat Aviation</h3><span class="when">Thabat</span></div>
+    <div class="item-head"><h3>Thabat Aviation</h3><span class="when">Thabat · now Thavco on the App Store</span></div>
     <p>Flight and hotel booking app with live search, booking flows and secure payments. I built it in Flutter with MVVM and Riverpod, with separate dev, staging and production builds.</p>
-    <p class="meta"><a href="https://apps.apple.com/sa/app/thabat-aviation/id6801677418">App Store</a><span class="stack">Flutter · Riverpod · MVVM · Payments</span></p>
+    <div class="shots"><img src="img/thavco-1.jpg" alt="Thavco app: start screen" loading="lazy" width="415" height="900"><img src="img/thavco-2.jpg" alt="Thavco app: flight results" loading="lazy" width="415" height="900"><img src="img/thavco-3.jpg" alt="Thavco app: hotel search" loading="lazy" width="415" height="900"><img src="img/thavco-4.jpg" alt="Thavco app: bookings" loading="lazy" width="415" height="900"></div>
+    <p class="meta"><a href="https://apps.apple.com/sa/app/thavco/id6801677418">App Store</a><span class="stack">Flutter · Riverpod · MVVM · Payments</span></p>
   </div>
 
   <div class="item">
@@ -130,19 +135,21 @@
   <div class="item">
     <div class="item-head"><h3>Yamdi<span class="ar">يمدي</span></h3><span class="when">Namkin AI Hackathon · 2026</span></div>
     <p>Checks a multi-city trip (flights, trains, hotels, activities) for timing conflicts before you pay, tells you what to book and when, and re-plans when something is delayed. Built on my own in Flutter for iPhone, Android and the web, with a Dart rules engine covered by unit tests, an offline wallet, and AI that reads booking text and explains each problem.</p>
-    <p class="meta"><a href="https://jumandhaher.github.io/yamdi-site/">Project site</a><span class="stack">Flutter · Riverpod · AI</span></p>
+    <div class="shots"><img src="img/yamdi-plan.jpg" alt="Yamdi: a multi-city trip plan" loading="lazy" width="415" height="900"><img src="img/yamdi-check.jpg" alt="Yamdi: trip check result with problems found" loading="lazy" width="415" height="900"></div>
+    <p class="meta"><a href="https://jumandhaher.github.io/yamdi-site/app/">Try the web app</a><a href="https://jumandhaher.github.io/yamdi-site/">Project site</a><span class="stack">Flutter · Riverpod · AI</span></p>
   </div>
 
   <div class="item">
     <div class="item-head"><h3>Al-Husna<span class="ar">الحسنى</span></h3><span class="when">Personal project</span></div>
-    <p>Daily adhkar and the Names of Allah, with its own small design system. I've maintained it through more than 45 releases.</p>
+    <p>Daily adhkar and the Names of Allah, with its own small design system. I've maintained it through more than 45 releases, and it's available today on Google Play and the web.</p>
+    <div class="shots"><img src="img/alhusna.jpg" alt="Al-Husna: the Names of Allah screen" loading="lazy" width="415" height="900"></div>
     <p class="meta"><a href="https://play.google.com/store/apps/details?id=com.juman.alhusna.names">Google Play</a><a href="https://alhusnanames.netlify.app">Web</a><span class="stack">Flutter · Web</span></p>
   </div>
 
   <div class="item">
     <div class="item-head"><h3>Golden</h3><span class="when">Personal project</span></div>
     <p>Gold savings tracker with goals, first released on the App Store in SwiftUI. The Flutter rebuild is bilingual and adds a Zakat calculator, live gold prices, offline storage and PDF export.</p>
-    <p class="meta"><a href="https://jumandhaher.github.io/Goldeen/">Project page</a><a href="https://github.com/JumanDhaher/goldenApp">Code</a><span class="stack">SwiftUI · Flutter · Riverpod · Hive</span></p>
+    <p class="meta"><a href="https://jumandhaher.github.io/Goldeen/">Web app</a><a href="https://github.com/JumanDhaher/goldenApp">Code</a><span class="stack">SwiftUI · Flutter · Riverpod · Hive</span></p>
   </div>
 
   <div class="item">
@@ -163,7 +170,7 @@
       <h3>Thabat Company <span>· Flutter Developer &amp; Project Coordinator</span></h3>
       <div class="sub">Full-time · Riyadh</div>
       <ul>
-        <li><b>Thabat Aviation</b> (first project): built the flight and hotel booking app in Flutter with MVVM and Riverpod, including payments and dev, staging and production builds. Released on the App Store.</li>
+        <li><b>Thabat Aviation</b> (first project, now Thavco on the App Store): built the flight and hotel booking app in Flutter with MVVM and Riverpod, including payments and dev, staging and production builds.</li>
         <li><b>Tharaa Gate</b> (second): built the luxury e-commerce and auctions app in Flutter, with secure checkout, VIP tiers and the LiveKit live-streaming module.</li>
         <li><b>TCC</b> (current): defined the Device Gateway for this security platform, and now coordinate its build and lead validation and testing.</li>
         <li>Set up the Apple Developer and Google Play organization accounts (including DUNS), handled store submissions and ran user testing before releases.</li>
@@ -228,15 +235,15 @@
     <div class="when">2016 – 2020</div>
     <div>
       <h3>Arab Open University <span>· B.Sc. Information Technology &amp; Computing</span></h3>
-      <ul><li>GPA 3.94 / 4. First place in the IT graduation projects competition 2019/2020 for a self-attendance system.</li></ul>
+      <ul><li>GPA 3.94 / 4. First place in the IT graduation projects competition 2019/2020 for a self-attendance system built with Xamarin.Forms, ASP.NET Core and SQL Server.</li></ul>
     </div>
   </div>
 
   <div class="job">
-    <div class="when">2020 – 2026</div>
+    <div class="when">2018 – 2026</div>
     <div>
-      <h3>Hackathons &amp; internship</h3>
-      <ul><li>Namkin AI Hackathon 2026 (Yamdi), Hamthon and Okoul hackathons, and an Android internship at BYTECODE in 2020.</li></ul>
+      <h3>Hackathons, internship &amp; teaching</h3>
+      <ul><li>Namkin AI Hackathon 2026 (Yamdi), and the Hamthon (COVID-19) and Okoul hackathons.</li><li>Android Developer intern at BYTECODE (May – Aug 2020), working on UI and backend integration in Android apps.</li><li>Assistant teacher for the university Java programming course (2018/2019).</li></ul>
     </div>
   </div>
 
