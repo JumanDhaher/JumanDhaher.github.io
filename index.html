@@ -52,7 +52,9 @@
   /* Work */
   .item { padding: 22px 0; border-top: 1px solid var(--line); }
   .item:last-child { border-bottom: 1px solid var(--line); }
-  .item-head { display: flex; justify-content: space-between; align-items: baseline; gap: 6px 16px; flex-wrap: wrap; margin-bottom: 6px; }
+  .item-head { display: flex; justify-content: space-between; align-items: center; gap: 6px 16px; flex-wrap: wrap; margin-bottom: 10px; }
+  .app-icon { width: 40px; height: 40px; border-radius: 10px; border: 1px solid var(--line); flex: 0 0 auto; object-fit: cover; background: #fff; }
+  .item-title { display: flex; align-items: center; gap: 12px; }
   h3 { font-size: 17.5px; font-weight: 600; margin: 0; }
   h3 .ar { font-weight: 400; color: var(--ink-3); margin-left: 10px; font-size: 16px; }
   .when { color: var(--ink-3); font-size: 14.5px; white-space: nowrap; }
@@ -120,40 +122,40 @@
   </div>
 
   <div class="item">
-    <div class="item-head"><h3>Thabat Aviation</h3><span class="when">Thabat · now Thavco on the App Store</span></div>
+    <div class="item-head"><div class="item-title"><img class="app-icon" src="img/icons/thavco.png" alt="" width="40" height="40"><h3>Thabat Aviation</h3></div><span class="when">Thabat · now Thavco on the App Store</span></div>
     <p>Flight and hotel booking app with live search, booking flows and secure payments. I built it in Flutter with MVVM and Riverpod, with separate dev, staging and production builds.</p>
     <div class="shots"><img src="img/thavco-1.jpg" alt="Thavco app: start screen" loading="lazy" width="415" height="900"><img src="img/thavco-2.jpg" alt="Thavco app: flight results" loading="lazy" width="415" height="900"><img src="img/thavco-3.jpg" alt="Thavco app: hotel search" loading="lazy" width="415" height="900"><img src="img/thavco-4.jpg" alt="Thavco app: bookings" loading="lazy" width="415" height="900"></div>
     <p class="meta"><a href="https://apps.apple.com/sa/app/thavco/id6801677418">App Store</a><span class="stack">Flutter · Riverpod · MVVM · Payments</span></p>
   </div>
 
   <div class="item">
-    <div class="item-head"><h3>Tharaa Gate</h3><span class="when">Thabat</span></div>
+    <div class="item-head"><div class="item-title"><img class="app-icon" src="img/icons/tharaa.png" alt="" width="40" height="40"><h3>Tharaa Gate</h3></div><span class="when">Thabat</span></div>
     <p>Luxury e-commerce and auctions platform with VIP loyalty tiers. Besides the main app, I delivered the live-streaming part on LiveKit: video and audio rooms, chat, speaker management and animated reactions.</p>
     <p class="meta"><a href="https://tharaagate.com/en">tharaagate.com</a><span class="stack">Flutter · LiveKit · E-commerce</span></p>
   </div>
 
   <div class="item">
-    <div class="item-head"><h3>Yamdi<span class="ar">يمدي</span></h3><span class="when">Namkin AI Hackathon · 2026</span></div>
+    <div class="item-head"><div class="item-title"><img class="app-icon" src="img/icons/yamdi.svg" alt="" width="40" height="40"><h3>Yamdi<span class="ar">يمدي</span></h3></div><span class="when">Namkin AI Hackathon · 2026</span></div>
     <p>Checks a multi-city trip (flights, trains, hotels, activities) for timing conflicts before you pay, tells you what to book and when, and re-plans when something is delayed. Built on my own in Flutter for iPhone, Android and the web, with a Dart rules engine covered by unit tests, an offline wallet, and AI that reads booking text and explains each problem.</p>
     <div class="shots"><img src="img/yamdi-plan.jpg" alt="Yamdi: a multi-city trip plan" loading="lazy" width="415" height="900"><img src="img/yamdi-check.jpg" alt="Yamdi: trip check result with problems found" loading="lazy" width="415" height="900"></div>
     <p class="meta"><a href="https://jumandhaher.github.io/yamdi-site/app/">Try the web app</a><a href="https://jumandhaher.github.io/yamdi-site/">Project site</a><span class="stack">Flutter · Riverpod · AI</span></p>
   </div>
 
   <div class="item">
-    <div class="item-head"><h3>Al-Husna<span class="ar">الحسنى</span></h3><span class="when">Personal project</span></div>
+    <div class="item-head"><div class="item-title"><img class="app-icon" src="img/icons/husna.png" alt="" width="40" height="40"><h3>Al-Husna<span class="ar">الحسنى</span></h3></div><span class="when">Personal project</span></div>
     <p>Daily adhkar and the Names of Allah, with its own small design system. I've maintained it through more than 45 releases, and it's available today on Google Play and the web.</p>
     <div class="shots"><img src="img/alhusna.jpg" alt="Al-Husna: the Names of Allah screen" loading="lazy" width="415" height="900"></div>
     <p class="meta"><a href="https://play.google.com/store/apps/details?id=com.juman.alhusna.names">Google Play</a><a href="https://alhusnanames.netlify.app">Web</a><span class="stack">Flutter · Web</span></p>
   </div>
 
   <div class="item">
-    <div class="item-head"><h3>Golden</h3><span class="when">Personal project</span></div>
+    <div class="item-head"><div class="item-title"><img class="app-icon" src="img/icons/golden.png" alt="" width="40" height="40"><h3>Golden</h3></div><span class="when">Personal project</span></div>
     <p>Gold savings tracker with goals, first released on the App Store in SwiftUI. The Flutter rebuild is bilingual and adds a Zakat calculator, live gold prices, offline storage and PDF export.</p>
     <p class="meta"><a href="https://jumandhaher.github.io/Goldeen/">Web app</a><a href="https://github.com/JumanDhaher/goldenApp">Code</a><span class="stack">SwiftUI · Flutter · Riverpod · Hive</span></p>
   </div>
 
   <div class="item">
-    <div class="item-head"><h3>Hawaaworld<span class="ar">عالم حواء</span></h3><span class="when">2020–2023</span></div>
+    <div class="item-head"><div class="item-title"><img class="app-icon" src="img/icons/hawaa.png" alt="" width="40" height="40"><h3>Hawaaworld<span class="ar">عالم حواء</span></h3></div><span class="when">2020–2023</span></div>
     <p>One of the larger Arabic women's communities. I rebuilt the app from scratch in Flutter, with stories, chat, video uploads and posts, plus ads, push notifications and in-app purchases, and kept it published on both stores.</p>
     <p class="meta"><span class="stack">Flutter · Firebase · Google Ad Manager · In-app purchases</span></p>
   </div>
