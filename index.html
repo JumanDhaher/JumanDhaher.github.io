@@ -113,20 +113,39 @@
 
   <div class="item">
     <div class="item-head"><div class="item-title"><img class="app-icon" src="img/icons/tcc.png" alt="" width="44" height="44"><h3>TCC Unified Security Platform</h3></div><span class="when">Thabat · current project</span></div>
-    <p>A Saudi unified security platform for video, access control and intrusion detection. I built the complete platform: the Flutter mobile app, the Next.js website, the admin and operator panels, a NestJS API on PostgreSQL, the Go device gateway that connects on-site devices to the cloud in real time, and an AI assistant that answers operators in Arabic. I researched the device integration approach, and I coordinate the work and run validation and testing.</p>
-    <p class="meta"><span class="stack">Flutter · Next.js · NestJS · Go · PostgreSQL · AI assistant</span></p>
+    <p>A Saudi platform that brings video, access control and intrusion detection into one system. I built the complete platform.</p>
+    <ul>
+      <li><b>Device Gateway (Go):</b> I researched how on-site devices could reach the cloud, then built the gateway. It finds devices on the local network, talks to Hikvision, Dahua and Axis cameras over ONVIF and to access control over OSDP and Wiegand, opens doors and places intercom calls, streams live video from RTSP to the browser through LiveKit, and saves recordings to the cloud.</li>
+      <li><b>Apps:</b> a Flutter mobile app (live cameras, alerts, doors, intercom, incidents, Face ID sign-in, Arabic-first), a Next.js website, and admin and operator consoles.</li>
+      <li><b>Backend:</b> a NestJS API on PostgreSQL with multiple tenants, roles and permissions, audit logs and PDPL privacy tools.</li>
+      <li><b>AI:</b> a Python service that finds people and vehicles in recordings and lets operators search footage by description, and an Arabic assistant (MCP) that can act on cameras, doors and incidents with permission checks.</li>
+      <li>I also coordinate the work across teams and run the technical validation and testing.</li>
+    </ul>
+    <p class="meta"><span class="stack">Flutter · Next.js · NestJS · Go · PostgreSQL · LiveKit · Python · MCP</span></p>
   </div>
 
   <div class="item">
     <div class="item-head"><div class="item-title"><img class="app-icon" src="img/icons/thavco.png" alt="" width="44" height="44"><h3>Thabat Aviation</h3></div><span class="when">Thabat · now Thavco on the App Store</span></div>
-    <p>Travel app for flights, hotels, visas, holiday packages and offers, with secure payments in Arabic and English. I built it in Flutter with Riverpod and Clean Architecture, with crash monitoring and four build environments from dev to production.</p>
+    <p>Travel booking app, now on the App Store as Thavco. I built it in Flutter with Riverpod and Clean Architecture.</p>
+    <ul>
+      <li>Flights, hotels, visas, holiday packages, offers, places to visit and booking history.</li>
+      <li>Secure card payments, Google Maps, Arabic and English.</li>
+      <li>Crash monitoring with Sentry and Crashlytics, and four build environments from dev to production.</li>
+    </ul>
     <p class="meta"><a href="https://apps.apple.com/sa/app/thavco/id6801677418">App Store</a><span class="stack">Flutter · Riverpod · Clean Architecture · Payments · Sentry</span></p>
   </div>
 
   <div class="item">
     <div class="item-head"><div class="item-title"><img class="app-icon" src="img/icons/tharaa.png" alt="" width="44" height="44"><h3>Tharaa Gate</h3></div><span class="when">Thabat</span></div>
-    <p>Luxury e-commerce and auctions platform with VIP loyalty tiers. I built the complete platform (the Flutter mobile app, the website and the admin panel), including live-streamed selling on LiveKit: video and audio rooms, chat, speaker management and animated reactions.</p>
-    <p class="meta"><a href="https://tharaagate.com/en">tharaagate.com</a><span class="stack">Flutter · Website · Admin panel · LiveKit · E-commerce</span></p>
+    <p>Luxury e-commerce and auctions platform. I built the complete platform: the Flutter app for iPhone and Android, the customer website, and the admin panel in Laravel and Filament.</p>
+    <ul>
+      <li><b>Auctions:</b> live bidding, watch lists, ending-soon alerts and payment deadlines.</li>
+      <li><b>Live-streamed selling</b> on LiveKit: video and audio rooms, chat, speaker management and animated reactions.</li>
+      <li><b>Shopping:</b> cart and step-by-step checkout, sell your item, make an offer, pre-orders, booking store visits, returns, PDF invoices, several currencies, Arabic and English, Google and Apple sign-in.</li>
+      <li><b>Loyalty:</b> VIP levels, a customer wallet, deals and discount codes, and price alerts.</li>
+      <li><b>Admin:</b> roles and permissions, activity log, finance ledger, support tickets, search, and a CMS for pages, the blog and banners.</li>
+    </ul>
+    <p class="meta"><a href="https://tharaagate.com/en">tharaagate.com</a><span class="stack">Flutter · Laravel · Filament · LiveKit · Meilisearch</span></p>
   </div>
 
   <div class="item">
@@ -149,8 +168,8 @@
 
   <div class="item">
     <div class="item-head"><div class="item-title"><img class="app-icon" src="img/icons/hawaa.png" alt="" width="44" height="44"><h3>Hawaaworld<span class="ar">عالم حواء</span></h3></div><span class="when">2020–2023</span></div>
-    <p>A leading Arabic women's online community. I rebuilt the app from scratch in Flutter, with stories, chat, video uploads and posts, plus ads, push notifications and in-app purchases, and kept it published on both stores.</p>
-    <p class="meta"><span class="stack">Flutter · Firebase · Google Ad Manager · In-app purchases</span></p>
+    <p>A leading Arabic women's online community. I first worked on the native Android app in Java, then rebuilt the app from scratch in Flutter: stories, posts with photos and video, drafts, categories, search, private messages and profiles. I added ads with consent, in-app purchases, analytics, push notifications and offline caching, and kept it published on both stores through version 3.2.</p>
+    <p class="meta"><span class="stack">Flutter · Provider · Firebase · Google Ad Manager · Hive</span></p>
   </div>
 
   <div class="item">
@@ -177,9 +196,9 @@
       <h3>Thabat Company <span>· Flutter Developer &amp; Project Coordinator</span></h3>
       <div class="sub">Full-time · Riyadh</div>
       <ul>
-        <li><b>Thabat Aviation</b> (first project, now Thavco on the App Store): built the travel app (flights, hotels, visas, holiday packages, offers) in Flutter with Riverpod and Clean Architecture, including payments and four build environments.</li>
-        <li><b>Tharaa Gate</b> (second): built the complete luxury e-commerce and auctions platform (Flutter app, website and admin panel), with secure checkout, VIP tiers and the LiveKit live-streaming module.</li>
-        <li><b>TCC</b> (current): built the complete platform (mobile app, website, admin and operator panels, API, device gateway, AI assistant); coordinate the work and lead validation and testing.</li>
+        <li><b>Thabat Aviation</b> (first project, now Thavco on the App Store): built the travel app (flights, hotels, visas, holiday packages, offers) in Flutter with Riverpod and Clean Architecture, with payments, crash monitoring and four build environments.</li>
+        <li><b>Tharaa Gate</b> (second): built the complete luxury e-commerce and auctions platform: Flutter app, website and Laravel/Filament admin panel, with auctions, live-streamed selling on LiveKit, VIP levels, wallet and checkout.</li>
+        <li><b>TCC</b> (current): built the complete platform: Flutter app, Next.js website, admin and operator consoles, NestJS API, the Go device gateway for cameras, doors and intercoms, and AI video analysis and assistant; coordinate the work and lead validation and testing.</li>
         <li>Set up the Apple Developer and Google Play organization accounts (including DUNS), handled store submissions and ran user testing before releases.</li>
       </ul>
     </div>
@@ -190,7 +209,7 @@
     <div>
       <h3>Entemaa <span>· Flutter Developer</span></h3>
       <div class="sub">Part-time</div>
-      <ul><li>Built a QR-code rewards app from scratch: points, store, OTP sign-in and push notifications for promotions.</li></ul>
+      <ul><li>Built a QR-code rewards app from scratch in Flutter (GetX): points, store and favourites, OTP sign-in, location features and push notifications for promotions.</li></ul>
     </div>
   </div>
 
@@ -201,7 +220,7 @@
       <div class="sub">Full-time · Android (Java) until Feb 2021, then Flutter</div>
       <ul>
         <li>Maintained the native Android app (Java), then rebuilt the whole app in Flutter.</li>
-        <li>Shipped stories, chat, video uploads and posts, and integrated Google Ad Manager, Firebase notifications and in-app purchases.</li>
+        <li>Shipped stories, posts with photos and video, drafts, search and private messages, and integrated Google Ad Manager with consent, in-app purchases, Firebase Analytics and notifications, and Hive caching.</li>
       </ul>
     </div>
   </div>
@@ -213,20 +232,21 @@
       <div class="sub">Part-time · Android (Kotlin) until Apr 2021, then Flutter</div>
       <ul>
         <li>Ghnimat: e-commerce app with Google Maps, cart, search, payments and push notifications.</li>
-        <li>PocketUp: a loyalty app with stamp cards, vouchers and offers. Redesigned and maintained the Kotlin Android app, then rebuilt it in Flutter.</li>
+        <li>PocketUp: a loyalty app with stamp cards, vouchers, offers from nearby places on a map, friends, gifting stamps and an inbox. Redesigned and maintained the Kotlin Android app, then rebuilt it in Flutter.</li>
       </ul>
     </div>
   </div>
 
   <h2 id="skills">Skills</h2>
   <dl class="skills">
-    <dt>Mobile</dt><dd>Flutter, Dart, SwiftUI, Riverpod, Provider, GetX, MVVM, Clean Architecture, build flavors</dd>
-    <dt>Payments &amp; real-time</dt><dd>Moyasar, HyperPay, Apple Pay, in-app purchases, LiveKit, ZegoCloud</dd>
-    <dt>Web &amp; backend</dt><dd>Next.js, NestJS, PostgreSQL, Go, Docker, REST APIs</dd>
-    <dt>Data &amp; services</dt><dd>Firebase and FCM, Supabase, CloudKit, Hive, Drift</dd>
-    <dt>AI</dt><dd>AI-assisted development and code review, LLM features (TCC operator assistant)</dd>
-    <dt>Release</dt><dd>App Store Connect, Google Play Console, Firebase App Distribution, Git, Figma</dd>
-    <dt>Languages</dt><dd>Dart, TypeScript, Go, Swift, Kotlin, Java · Arabic (native), English (professional)</dd>
+    <dt>Mobile</dt><dd>Flutter, Dart, SwiftUI, Riverpod, Provider, GetX, MVVM, Clean Architecture, go_router, Dio</dd>
+    <dt>Web &amp; backend</dt><dd>Next.js, React, NestJS, Laravel, Filament, Go, PostgreSQL, Redis, REST APIs, Docker</dd>
+    <dt>Real-time &amp; devices</dt><dd>LiveKit, WebRTC, RTSP, ONVIF, OSDP, WebSockets, ZegoCloud</dd>
+    <dt>Payments</dt><dd>Moyasar, HyperPay, Apple Pay, in-app purchases</dd>
+    <dt>Data &amp; services</dt><dd>Firebase (FCM, Crashlytics, Analytics), Sentry, Supabase, CloudKit, Hive, Drift</dd>
+    <dt>AI</dt><dd>AI-assisted development, LLM assistant over MCP, video object detection and search</dd>
+    <dt>Release</dt><dd>App Store Connect, Google Play Console, Firebase App Distribution, CI/CD, Git, Figma</dd>
+    <dt>Languages</dt><dd>Dart, TypeScript, Go, PHP, Python, Swift, Kotlin, Java · Arabic (native), English (professional)</dd>
   </dl>
 
   <h2 id="education">Education &amp; training</h2>
