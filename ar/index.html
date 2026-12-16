@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>جمان ظاهر · مطوّرة Flutter</title>
+<meta name="description" content="جمان ظاهر، مطوّرة Flutter ومنسّقة مشاريع في الرياض. خمس سنوات في بناء تطبيقات iOS وAndroid ونشرها، وبناء منصات متكاملة من الألف إلى الياء." />
+<meta property="og:title" content="جمان ظاهر · مطوّرة Flutter ومنسّقة مشاريع" />
+<meta property="og:description" content="خمس سنوات في بناء تطبيقات iOS وAndroid ونشرها، وبناء منصات متكاملة من الألف إلى الياء، في الرياض." />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="ar_SA" />
+<meta property="og:url" content="https://jumandhaher.github.io/ar/" />
+<meta property="og:image" content="https://jumandhaher.github.io/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="جمان ظاهر، مطوّرة Flutter ومنسّقة مشاريع، الرياض" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="canonical" href="https://jumandhaher.github.io/ar/" />
+<link rel="alternate" hreflang="en" href="https://jumandhaher.github.io/" />
+<link rel="alternate" hreflang="ar" href="https://jumandhaher.github.io/ar/" />
+<link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+<link rel="icon" href="../favicon-32.png" type="image/png" sizes="32x32" />
+<link rel="apple-touch-icon" href="../apple-touch-icon.png" />
+<meta name="theme-color" content="#fbfaf7" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Noto+Naskh+Arabic:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --bg: #fbfaf7;
+    --ink: #1d1c1a;
+    --ink-2: #4c4a46;
+    --ink-3: #85827b;
+    --line: #e6e3dc;
+    --link: #1f5f5b;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #161514; --ink: #ecebe7; --ink-2: #bdbab3; --ink-3: #8a877f; --line: #2c2a27; --link: #8cc7c0; }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0; background: var(--bg); color: var(--ink);
+    font: 16.5px/1.85 'IBM Plex Sans Arabic', 'IBM Plex Sans', system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page { max-width: 760px; margin: 0 auto; padding: 72px 20px 56px; }
+  @media (max-width: 600px) { .page { padding: 40px 16px 40px; } }
+
+  a { color: var(--link); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; text-decoration-color: color-mix(in srgb, var(--link) 40%, transparent); }
+  a:hover { text-decoration-color: var(--link); }
+  a:focus-visible { outline: 2px solid var(--link); outline-offset: 2px; border-radius: 2px; }
+  p { margin: 0 0 14px; }
+  .en { font-family: 'IBM Plex Sans', sans-serif; direction: ltr; unicode-bidi: isolate; }
+
+  /* Header */
+  h1 { font-family: 'Noto Naskh Arabic', serif; font-weight: 600; font-size: 44px; line-height: 1.3; margin: 0 0 6px; }
+  .role-line { color: var(--ink-2); margin: 0 0 18px; }
+  .contact { display: flex; flex-wrap: wrap; gap: 4px 18px; font-size: 15px; margin: 0 0 40px; }
+  .intro p { color: var(--ink-2); max-width: 640px; }
+  .intro p strong { color: var(--ink); font-weight: 500; }
+
+  /* Sections */
+  h2 { font-family: 'Noto Naskh Arabic', serif; font-weight: 600; font-size: 27px; margin: 64px 0 8px; }
+  .sec-note { color: var(--ink-3); font-size: 15px; margin: 0 0 8px; }
+
+  /* Work */
+  .item { padding: 22px 0; border-top: 1px solid var(--line); }
+  .item:last-child { border-bottom: 1px solid var(--line); }
+  .item-head { display: flex; justify-content: space-between; align-items: center; gap: 6px 16px; flex-wrap: wrap; margin-bottom: 10px; }
+  .app-icon { width: 44px; height: 44px; border-radius: 22%; box-shadow: 0 0 0 1px rgba(0,0,0,.08); flex: 0 0 auto; object-fit: cover; background: #fff; display: block; }
+  .item-title { display: flex; align-items: center; gap: 12px; }
+  h3 { font-size: 17.5px; font-weight: 600; margin: 0; }
+  h3 .en.alt { font-weight: 400; color: var(--ink-3); margin-right: 10px; font-size: 15px; }
+  .when { color: var(--ink-3); font-size: 14.5px; white-space: nowrap; }
+  .item p { color: var(--ink-2); margin: 0 0 8px; }
+  .meta { font-size: 14.5px; color: var(--ink-3); margin: 0; }
+  .meta a { margin-inline-end: 14px; }
+  .meta .stack { display: block; text-align: right; }
+  .item ul { margin: 0 0 8px; padding-inline-start: 18px; padding-inline-end: 0; color: var(--ink-2); }
+  .item li { margin: 4px 0; }
+  .job li b, .item li b { font-weight: 600; color: var(--ink); }
+  .item li::marker { color: var(--ink-3); }
+
+  .also { margin: 18px 0 0; padding: 0; list-style: none; }
+  .also li { padding: 6px 0; color: var(--ink-2); }
+  .also b { font-weight: 600; color: var(--ink); }
+
+  /* Experience */
+  .job { display: grid; grid-template-columns: 150px 1fr; gap: 4px 24px; padding: 22px 0; border-top: 1px solid var(--line); }
+  .job:last-child { border-bottom: 1px solid var(--line); }
+  .job .when { padding-top: 2px; white-space: normal; }
+  .job h3 span { font-weight: 400; color: var(--ink-2); }
+  .job .sub { color: var(--ink-3); font-size: 14.5px; margin: 2px 0 8px; }
+  .job ul { margin: 0; padding-inline-start: 18px; padding-inline-end: 0; color: var(--ink-2); }
+  .job li { margin: 4px 0; }
+  .job li::marker { color: var(--ink-3); }
+  @media (max-width: 600px) { .job { grid-template-columns: 1fr; } }
+
+  /* Skills */
+  dl.skills { display: grid; grid-template-columns: 190px 1fr; gap: 10px 24px; margin: 16px 0 0; }
+  dl.skills dt { font-weight: 500; }
+  dl.skills dd { margin: 0; color: var(--ink-2); }
+  dl.skills dd.en { text-align: right; }
+  @media (max-width: 600px) { dl.skills { grid-template-columns: 1fr; gap: 2px; } dl.skills dd { margin-bottom: 12px; } }
+
+  footer { margin-top: 72px; padding-top: 20px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 20px; color: var(--ink-3); font-size: 14.5px; }
+  footer .contact { margin: 0; font-size: 14.5px; }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <header>
+    <h1>جمان ظاهر</h1>
+    <p class="role-line">مطوّرة Flutter ومنسّقة مشاريع في شركة ثبات · الرياض، المملكة العربية السعودية</p>
+    <div class="contact">
+      <a class="en" href="mailto:juman.developer@gmail.com">juman.developer@gmail.com</a>
+      <a href="https://www.linkedin.com/in/juman-dhaher-12a883195">لينكدإن</a>
+      <a href="https://github.com/JumanDhaher">GitHub</a>
+      <a href="../Juman_Dhaher_CV.pdf">السيرة الذاتية (PDF بالإنجليزية)</a>
+      <a class="en" href="../" hreflang="en" lang="en">English</a>
+    </div>
+  </header>
+
+  <section class="intro">
+    <p>مطوّرة Flutter ومنسّقة مشاريع في الرياض، لديّ خمس سنوات من الخبرة في بناء تطبيقات iOS وAndroid، من تصميم البنية البرمجية حتى النشر على App Store وGoogle Play. ومنذ عام 2025 أبني منصات متكاملة من الألف إلى الياء، تشمل تطبيقات الجوال والمواقع ولوحات التحكم والخوادم وربط الأجهزة.</p>
+    <p>في شركة ثبات سلّمت ثلاثة منتجات: <strong>ثافكو</strong>، تطبيق لحجوزات السفر؛ و<strong>بوابة ثراء</strong>، منصة للتجارة الفاخرة والمزادات مع البيع بالبث المباشر؛ وأعمل حاليًا على <strong>TCC</strong>، منصة أمنية سعودية موحّدة تربط الكاميرات وأنظمة التحكم بالدخول وكشف التسلل بالسحابة. وقبلها أمضيت سنتين ونصفًا في عالم حواء، حيث أعدت بناء تطبيق من أبرز المجتمعات النسائية العربية بـFlutter. كما أبني تطبيقاتي الخاصة وأنشرها، ومنها الحسنى ويمدي.</p>
+  </section>
+
+  <h2 id="work">أعمال مختارة</h2>
+  <p class="sec-note">بعض هذه الأعمال لشركات أو عملاء ولا يمكن نشر روابطها.</p>
+
+  <div class="item">
+    <div class="item-head"><div class="item-title"><img class="app-icon" src="../img/icons/tcc.png" alt="" width="44" height="44"><h3>منصة TCC الأمنية الموحّدة</h3></div><span class="when">ثبات · المشروع الحالي</span></div>
+    <p>منصة سعودية تجمع المراقبة بالفيديو والتحكم بالدخول وكشف التسلل في نظام واحد. بنيت المنصة كاملة.</p>
+    <ul>
+      <li><b>بوابة الأجهزة (Go):</b> بحثت في طريقة وصول الأجهزة الموجودة في المواقع إلى السحابة، ثم بنيت البوابة. تكتشف الأجهزة على الشبكة المحلية، وتتواصل مع كاميرات Hikvision وDahua وAxis عبر ONVIF ومع أنظمة الدخول عبر OSDP وWiegand، وتفتح الأبواب وتجري مكالمات الإنتركم، وتبث الفيديو المباشر من RTSP إلى المتصفح عبر LiveKit، وتحفظ التسجيلات في السحابة.</li>
+      <li><b>التطبيقات:</b> تطبيق جوال بـFlutter (الكاميرات المباشرة، التنبيهات، الأبواب، الإنتركم، البلاغات، الدخول ببصمة الوجه، والعربية أولًا)، وموقع بـNext.js، ولوحتا تحكم للإدارة والمشغّلين.</li>
+      <li><b>الخادم:</b> واجهة برمجية بـNestJS على PostgreSQL، تدعم عدة جهات مستقلة، والأدوار والصلاحيات، وسجلات التدقيق، وأدوات الخصوصية وفق نظام حماية البيانات الشخصية.</li>
+      <li><b>الذكاء الاصطناعي:</b> خدمة بـPython تتعرّف على الأشخاص والمركبات في التسجيلات وتتيح للمشغّل البحث في المقاطع بالوصف، ومساعد عربي (MCP) ينفّذ إجراءات على الكاميرات والأبواب والبلاغات مع التحقق من الصلاحيات.</li>
+      <li>أنسّق العمل بين الفرق، وأقود التحقق التقني والاختبار.</li>
+    </ul>
+    <p class="meta"><span class="stack en">Flutter · Next.js · NestJS · Go · PostgreSQL · LiveKit · Python · MCP</span></p>
+  </div>
+
+  <div class="item">
+    <div class="item-head"><div class="item-title"><img class="app-icon" src="../img/icons/thavco.png" alt="" width="44" height="44"><h3>ثبات للطيران</h3></div><span class="when">ثبات · اليوم ثافكو على App Store</span></div>
+    <p>تطبيق لحجوزات السفر، منشور اليوم على App Store باسم ثافكو. بنيته بـFlutter مع Riverpod وClean Architecture.</p>
+    <ul>
+      <li>الطيران، الفنادق، التأشيرات، الباقات السياحية، العروض، أماكن الزيارة، وسجل الحجوزات.</li>
+      <li>دفع آمن بالبطاقات، وخرائط Google، والعربية والإنجليزية.</li>
+      <li>مراقبة الأعطال بـSentry وCrashlytics، وأربع بيئات تشغيل من التطوير حتى الإنتاج.</li>
+    </ul>
+    <p class="meta"><a href="https://apps.apple.com/sa/app/thavco/id6801677418">App Store</a><span class="stack en">Flutter · Riverpod · Clean Architecture · Payments · Sentry</span></p>
+  </div>
+
+  <div class="item">
+    <div class="item-head"><div class="item-title"><img class="app-icon" src="../img/icons/tharaa.png" alt="" width="44" height="44"><h3>بوابة ثراء</h3></div><span class="when">ثبات</span></div>
+    <p>منصة للتجارة الفاخرة والمزادات. بنيت المنصة كاملة: تطبيق Flutter للآيفون والأندرويد، وموقع العملاء، ولوحة التحكم بـLaravel وFilament.</p>
+    <ul>
+      <li><b>المزادات:</b> مزايدة مباشرة، وقوائم متابعة، وتنبيهات قرب الانتهاء، ومهل للدفع.</li>
+      <li><b>البيع بالبث المباشر</b> عبر LiveKit: غرف صوت وفيديو، ودردشة، وإدارة المتحدثين، وتفاعلات متحركة.</li>
+      <li><b>التسوق:</b> سلة وإتمام شراء على خطوات، وبيع القطع، وتقديم العروض، والطلب المسبق، وحجز زيارة المعرض، والإرجاع، وفواتير PDF، وعدة عملات، والعربية والإنجليزية، والدخول بحساب Google وApple.</li>
+      <li><b>الولاء:</b> مستويات VIP، ومحفظة للعميل، وصفقات وأكواد خصم، وتنبيهات الأسعار.</li>
+      <li><b>لوحة التحكم:</b> الأدوار والصلاحيات، وسجل النشاط، والسجل المالي، وتذاكر الدعم، والبحث، ونظام لإدارة الصفحات والمدونة والبنرات.</li>
+    </ul>
+    <p class="meta"><a class="en" href="https://tharaagate.com/ar">tharaagate.com</a><span class="stack en">Flutter · Laravel · Filament · LiveKit · Meilisearch</span></p>
+  </div>
+
+  <div class="item">
+    <div class="item-head"><div class="item-title"><img class="app-icon" src="../img/icons/yamdi.svg" alt="" width="44" height="44"><h3>يمدي<span class="en alt">Yamdi</span></h3></div><span class="when">هاكاثون نمكن للذكاء الاصطناعي · 2026</span></div>
+    <p>يفحص الرحلة متعددة المدن (طيران، قطارات، فنادق، أنشطة) بحثًا عن تعارض المواعيد قبل الدفع، ويخبرك ماذا تحجز ومتى، ويعيد التخطيط عند أي تأخير. بنيته بنفسي بـFlutter للآيفون والأندرويد والويب. قواعد الفحص في حزمة Dart مستقلة مع اختبارات وحدات، والرحلات تُحفظ على الجهاز، ومساعد «اسأل يمدي» يقرأ تأكيد الحجز الملصوق بالعربية أو الإنجليزية ويشرح كل مشكلة بالأرقام.</p>
+    <p class="meta"><a href="https://jumandhaher.github.io/yamdi-site/app/">جرّب التطبيق على الويب</a><a href="https://jumandhaher.github.io/yamdi-site/">موقع المشروع</a><span class="stack en">Flutter · Riverpod · Drift · Dart package</span></p>
+  </div>
+
+  <div class="item">
+    <div class="item-head"><div class="item-title"><img class="app-icon" src="../img/icons/husna.png" alt="" width="44" height="44"><h3>الحسنى<span class="en alt">Al-Husna</span></h3></div><span class="when">مشروع شخصي</span></div>
+    <p>أذكار يومية وأسماء الله الحسنى، بنظام تصميم خاص به. أطوّره منذ 2020 عبر أكثر من 45 إصدارًا، وهو متاح على Google Play والويب.</p>
+    <p class="meta"><a href="https://play.google.com/store/apps/details?id=com.juman.alhusna.names">Google Play</a><a href="https://alhusnanames.netlify.app">الويب</a><span class="stack en">Flutter · Web</span></p>
+  </div>
+
+  <div class="item">
+    <div class="item-head"><div class="item-title"><img class="app-icon" src="../img/icons/golden.png" alt="" width="44" height="44"><h3>قولدن<span class="en alt">Golden</span></h3></div><span class="when">مشروع شخصي</span></div>
+    <p>تطبيق لمتابعة ادخار الذهب وأهدافه، نُشر أولًا على App Store بـSwiftUI. والنسخة الجديدة بـFlutter ثنائية اللغة، وتضيف حاسبة الزكاة، وأسعار الذهب المباشرة، والحفظ دون اتصال، والتصدير إلى PDF.</p>
+    <p class="meta"><a href="https://jumandhaher.github.io/Goldeen/">التطبيق على الويب</a><a href="https://github.com/JumanDhaher/goldenApp">الكود</a><span class="stack en">SwiftUI · Flutter · Riverpod · Hive</span></p>
+  </div>
+
+  <div class="item">
+    <div class="item-head"><div class="item-title"><img class="app-icon" src="../img/icons/hawaa.png" alt="" width="44" height="44"><h3>عالم حواء<span class="en alt">Hawaaworld</span></h3></div><span class="when">2020–2023</span></div>
+    <p>من أبرز المجتمعات النسائية العربية على الإنترنت. عملت أولًا على تطبيق Android الأصلي بلغة Java، ثم أعدت بناء التطبيق من الصفر بـFlutter: القصص، والمنشورات بالصور والفيديو، والمسودات، والأقسام، والبحث، والرسائل الخاصة، والملفات الشخصية. وأضفت الإعلانات مع طلب الموافقة، والمشتريات داخل التطبيق، والتحليلات، والإشعارات، والتخزين دون اتصال، وحافظت على نشره في المتجرين حتى الإصدار 3.2.</p>
+    <p class="meta"><span class="stack en">Flutter · Provider · Firebase · Google Ad Manager · Hive</span></p>
+  </div>
+
+  <div class="item">
+    <div class="item-head"><div class="item-title"><img class="app-icon" src="../img/icons/entemaa.png" alt="" width="44" height="44"><h3>انتماء<span class="en alt">Entemaa</span></h3></div><span class="when">دوام جزئي · 2023–2024</span></div>
+    <p>تطبيق مكافآت بنيته من الصفر: يمسح العميل رمز QR لجمع النقاط، ويتصفح المتجر والمفضلة، ويصله إشعار بكل عرض جديد. والدخول برقم الجوال ورمز تحقق.</p>
+    <p class="meta"><span class="stack en">Flutter · GetX · REST · Firebase Messaging · QR scanning</span></p>
+  </div>
+
+  <div class="item">
+    <div class="item-head"><div class="item-title"><img class="app-icon" src="../img/icons/pocketup.png" alt="" width="44" height="44"><h3>PocketUp</h3></div><span class="when">Revival Lab · 2020–2022</span></div>
+    <p>تطبيق ولاء ببطاقات أختام رقمية وقسائم وعروض من الأماكن القريبة، مع الأصدقاء وإهداء الأختام. عملت أولًا على تطبيق Android الأصلي بلغة Kotlin، ثم أعدت بناءه بـFlutter.</p>
+    <p class="meta"><span class="stack en">Kotlin · Flutter · Firebase · Google Maps</span></p>
+  </div>
+
+  <ul class="also">
+    <li><b>أيضًا:</b> غنيمات، تطبيق تجارة إلكترونية بالخرائط والدفع (Revival Lab) · خمسة تطبيقات بـSwiftUI في أكاديمية Apple للمطورين.</li>
+  </ul>
+
+  <h2 id="experience">الخبرات</h2>
+
+  <div class="job">
+    <div class="when">أغسطس 2023 – الآن</div>
+    <div>
+      <h3>شركة ثبات <span>· مطوّرة Flutter ومنسّقة مشاريع</span></h3>
+      <div class="sub">دوام كامل · الرياض</div>
+      <ul>
+        <li><b>ثبات للطيران</b> (المشروع الأول، اليوم ثافكو على App Store): بنيت تطبيق السفر (طيران، فنادق، تأشيرات، باقات سياحية، عروض) بـFlutter مع Riverpod وClean Architecture، مع الدفع ومراقبة الأعطال وأربع بيئات تشغيل.</li>
+        <li><b>بوابة ثراء</b> (الثاني): بنيت منصة التجارة الفاخرة والمزادات كاملة: تطبيق Flutter والموقع ولوحة التحكم بـLaravel وFilament، مع المزادات والبيع بالبث المباشر عبر LiveKit ومستويات VIP والمحفظة وإتمام الشراء.</li>
+        <li><b>TCC</b> (الحالي): بنيت المنصة كاملة: تطبيق Flutter، وموقع Next.js، ولوحتي الإدارة والمشغّلين، والخادم بـNestJS، وبوابة الأجهزة بـGo للكاميرات والأبواب والإنتركم، وتحليل الفيديو والمساعد بالذكاء الاصطناعي. وأنسّق العمل وأقود التحقق والاختبار.</li>
+        <li>أنشأت حسابات الشركة في Apple Developer وGoogle Play (بما فيها رقم DUNS)، وتوليت رفع التطبيقات للمتاجر، وأجريت اختبارات المستخدمين قبل الإطلاق.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when">أكتوبر 2023 – مارس 2024</div>
+    <div>
+      <h3>انتماء <span>· مطوّرة Flutter</span></h3>
+      <div class="sub">دوام جزئي</div>
+      <ul><li>بنيت تطبيق مكافآت برمز QR من الصفر بـFlutter (GetX): النقاط، والمتجر والمفضلة، والدخول برمز تحقق، وخصائص الموقع، وإشعارات العروض.</li></ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when">أكتوبر 2020 – مارس 2023</div>
+    <div>
+      <h3>عالم حواء <span>· مطوّرة Flutter، وقبلها مطوّرة Android</span></h3>
+      <div class="sub">دوام كامل · Android (Java) حتى فبراير 2021، ثم Flutter</div>
+      <ul>
+        <li>طوّرت تطبيق Android الأصلي (Java)، ثم أعدت بناء التطبيق كاملًا بـFlutter.</li>
+        <li>أطلقت القصص، والمنشورات بالصور والفيديو، والمسودات، والبحث، والرسائل الخاصة، وربطت Google Ad Manager مع طلب الموافقة، والمشتريات داخل التطبيق، وتحليلات Firebase وإشعاراته، والتخزين المؤقت بـHive.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when">سبتمبر 2020 – سبتمبر 2022</div>
+    <div>
+      <h3>Revival Lab <span>· مطوّرة Flutter، وقبلها مطوّرة Android</span></h3>
+      <div class="sub">دوام جزئي · Android (Kotlin) حتى أبريل 2021، ثم Flutter</div>
+      <ul>
+        <li>غنيمات: تطبيق تجارة إلكترونية بخرائط Google، والسلة، والبحث، والدفع، والإشعارات.</li>
+        <li>PocketUp: تطبيق ولاء ببطاقات الأختام، والقسائم، وعروض الأماكن القريبة على الخريطة، والأصدقاء، وإهداء الأختام، وصندوق الرسائل. أعدت تصميم تطبيق Android بلغة Kotlin وطوّرته، ثم أعدت بناءه بـFlutter.</li>
+      </ul>
+    </div>
+  </div>
+
+  <h2 id="skills">المهارات</h2>
+  <dl class="skills">
+    <dt>تطبيقات الجوال</dt><dd class="en">Flutter, Dart, SwiftUI, Riverpod, Provider, GetX, MVVM, Clean Architecture, go_router, Dio</dd>
+    <dt>الويب والخوادم</dt><dd class="en">Next.js, React, NestJS, Laravel, Filament, Go, PostgreSQL, Redis, REST APIs, Docker</dd>
+    <dt>البث المباشر والأجهزة</dt><dd class="en">LiveKit, WebRTC, RTSP, ONVIF, OSDP, WebSockets, ZegoCloud</dd>
+    <dt>الدفع</dt><dd>Moyasar، HyperPay، Apple Pay، والمشتريات داخل التطبيق</dd>
+    <dt>البيانات والخدمات</dt><dd class="en">Firebase (FCM, Crashlytics, Analytics), Sentry, Supabase, CloudKit, Hive, Drift</dd>
+    <dt>الذكاء الاصطناعي</dt><dd>التطوير بمساعدة الذكاء الاصطناعي، ومساعد بالنماذج اللغوية عبر MCP، وكشف العناصر في الفيديو والبحث فيه</dd>
+    <dt>النشر</dt><dd class="en">App Store Connect, Google Play Console, Firebase App Distribution, CI/CD, Git, Figma</dd>
+    <dt>لغات البرمجة</dt><dd class="en">Dart, TypeScript, Go, PHP, Python, Swift, Kotlin, Java</dd>
+    <dt>اللغات</dt><dd>العربية (اللغة الأم)، والإنجليزية (مستوى مهني)</dd>
+  </dl>
+
+  <h2 id="education">التعليم والتدريب</h2>
+
+  <div class="job">
+    <div class="when">2023 – 2024</div>
+    <div>
+      <h3>أكاديمية Apple للمطورين <span>· برنامج تطوير iOS، الرياض</span></h3>
+      <ul><li>بنيت خمسة تطبيقات iOS بـSwiftUI وMVVM وCloudKit: رقيب، ومواقف الحرم، وتعليم البرمجيات، وHuntHint، وTrack Trips.</li></ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when">2016 – 2020</div>
+    <div>
+      <h3>الجامعة العربية المفتوحة <span>· بكالوريوس تقنية المعلومات والحوسبة</span></h3>
+      <ul><li>المعدل 3.94 من 4. المركز الأول في مسابقة مشاريع التخرج لتقنية المعلومات 2019/2020 عن نظام حضور ذاتي بـXamarin.Forms وASP.NET Core وSQL Server.</li></ul>
+    </div>
+  </div>
+
+  <div class="job">
+    <div class="when">2018 – 2026</div>
+    <div>
+      <h3>الهاكاثونات والتدريب والتدريس</h3>
+      <ul><li>هاكاثون نمكن للذكاء الاصطناعي 2026: أكملت البرنامج (8 أسابيع، 25 درسًا) وبنيت يمدي.</li><li>هاكاثون همثون (كوفيد-19) وهاكاثون أكول.</li><li>متدربة في تطوير Android لدى BYTECODE (مايو – أغسطس 2020)، في بناء الواجهات وربطها بالخادم.</li><li>معيدة مساعدة في مقرر البرمجة بلغة Java في الجامعة (2018/2019).</li></ul>
+    </div>
+  </div>
+
+  <footer>
+    <div class="contact">
+      <a class="en" href="mailto:juman.developer@gmail.com">juman.developer@gmail.com</a>
+      <a class="en" href="tel:+966536349025">+966 53 634 9025</a>
+    </div>
+    <span>© <span id="yr">2026</span> جمان ظاهر</span>
+  </footer>
+
+</div>
+<script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+</body>
+</html>
